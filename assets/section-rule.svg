@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="22" viewBox="0 0 1200 22"><path d="M0 11H1200" stroke="#303842"/><path d="M0 11H180" stroke="#ef3340" stroke-width="3"/><path d="M180 11H220" stroke="#ff5964" stroke-width="1"/><circle cx="1190" cy="11" r="4" fill="#ef3340"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="28" viewBox="0 0 1280 28" fill="none" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="rule-lead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1f1f"/>
+      <stop offset="72%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#ff1f1f" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <!-- Main architectural hairline -->
+  <line x1="0" y1="14" x2="1280" y2="14" stroke="#60605a" stroke-opacity="0.38" stroke-width="1"/>
+  <!-- Blood-red technical lead bar + geometric segmented ticks -->
+  <rect x="0" y="12.5" width="156" height="3" fill="url(#rule-lead)"/>
+  <rect x="166" y="12.5" width="26" height="3" fill="#ff1f1f" fill-opacity="0.78"/>
+  <rect x="198" y="13" width="10" height="2" fill="#ff1f1f" fill-opacity="0.5"/>
+  <!-- Left bracket tick -->
+  <path d="M1 7V14H8" stroke="#ff1f1f" stroke-width="1.5"/>
+  <!-- Centered diamond motif echoing the JP monogram geometry -->
+  <polygon points="640,7 647,14 640,21 633,14" fill="#060606" stroke="#ff1f1f" stroke-width="1.5"/>
+  <polygon points="640,11 643,14 640,17 637,14" fill="#ff1f1f"/>
+  <!-- Right telemetry bracket & square indicator -->
+  <path d="M1248 9H1254V19H1248" stroke="#60605a" stroke-opacity="0.6" stroke-width="1.1"/>
+  <rect x="1264" y="10" width="8" height="8" fill="#ff1f1f"/>
+  <rect x="1260.5" y="6.5" width="15" height="15" stroke="#ff1f1f" stroke-opacity="0.42" stroke-width="1"/>
+</svg>

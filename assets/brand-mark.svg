@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><rect width="160" height="160" rx="24" fill="#0b0d10"/><path d="M80 18 99 37V66H128L147 85H99V142L80 123V85H32L13 66H61V37Z" fill="#f4f5f7"/><path d="M108 101H147L128 120Z" fill="#ef3340"/><path d="M73 42 87 56V104L73 118Z" fill="#0b0d10"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 1200 1200" fill="none" role="img" aria-label="Jeizi Productions official brand mark">
+  <title>Jeizi Productions</title>
+  <!-- Official Jeizi Productions geometric JP diamond monogram (traced from official jeizi-logo.png) -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M569.5 34.5V543H975L741.5 309.5V485H626.5V34L1193.5 599.5L1137 656H741.5V890L835 796.5L916 877.5L626.5 1165.5V656H569.5V1165.5L4 600L60.5 543H455V310L402 363L321 282L569.5 34.5ZM222.5 656H455V888.5L222.5 656Z"/>
+  <polygon fill="#d30000" points="856,725 1183,725 1019.5,888.5"/>
+</svg>

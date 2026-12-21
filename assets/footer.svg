@@ -1,1 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170"><defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1b222b"/></pattern></defs><rect width="1200" height="170" rx="8" fill="#0b0d10"/><rect width="1200" height="170" rx="8" fill="url(#g)"/><path d="M0 1H1200" stroke="#303842"/><path d="M0 1H260" stroke="#ef3340" stroke-width="3"/><text x="48" y="75" fill="#f4f5f7" font-family="Arial,sans-serif" font-size="42" font-weight="900">LET'S BUILD SOMETHING BOLD.</text><text x="50" y="112" fill="#9ba3ad" font-family="monospace" font-size="14" letter-spacing="1">DESIGN WITH INTENT / BUILD WITH PURPOSE</text><text x="1150" y="100" fill="#ef3340" font-family="Arial,sans-serif" font-size="48" text-anchor="middle">↗</text><text x="48" y="148" fill="#68727e" font-family="monospace" font-size="11">JEIZI PRODUCTIONS / 2026</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" fill="none" role="img" aria-label="Let's build something bold — Jeizi Productions">
+  <title>Let's Build Something Bold — Jeizi Productions</title>
+  <defs>
+    <pattern id="f-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f2f2ec" stroke-opacity="0.042" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="f-glow" cx="88%" cy="55%" r="44%">
+      <stop offset="0%" stop-color="#ff1f1f" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ff1f1f" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ff1f1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="f-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1f1f"/>
+      <stop offset="68%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#ff1f1f" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footer-clip">
+      <rect width="1280" height="200" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footer-clip)">
+    <rect width="1280" height="200" fill="#060606"/>
+    <rect width="1280" height="200" fill="url(#f-grid)"/>
+    <rect width="1280" height="200" fill="url(#f-glow)"/>
+
+    <!-- Ghost outlined watermark -->
+    <text x="720" y="182" fill="none" stroke="#f2f2ec" stroke-opacity="0.045" stroke-width="1.2" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="4">JEIZI</text>
+
+    <!-- Outer border + crisp inset top red accent rule -->
+    <rect x="0.5" y="0.5" width="1279" height="199" rx="4" stroke="#f2f2ec" stroke-opacity="0.12"/>
+    <rect x="48" y="0.5" width="280" height="3" fill="url(#f-sweep)"/>
+
+    <!-- Signature 4 corner blood-red technical crop marks -->
+    <path d="M16 26V16H26" stroke="#ff1f1f" stroke-width="1.6" stroke-opacity="0.88"/>
+    <path d="M1254 16H1264V26" stroke="#ff1f1f" stroke-width="1.6" stroke-opacity="0.88"/>
+    <path d="M16 174V184H26" stroke="#ff1f1f" stroke-width="1.6" stroke-opacity="0.88"/>
+    <path d="M1254 184H1264V174" stroke="#ff1f1f" stroke-width="1.6" stroke-opacity="0.88"/>
+
+    <!-- Left vertical red anchor -->
+    <rect x="48" y="34" width="6" height="132" fill="#ff1f1f"/>
+
+    <!-- Eyebrow status -->
+    <rect x="76" y="40" width="6" height="6" fill="#ff1f1f"/>
+    <text x="92" y="47" fill="#9a9a92" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2.6">OPEN FOR SELECTED PROJECTS  //  REMOTE WORLDWIDE</text>
+
+    <!-- Main Closing Display Copy -->
+    <text x="74" y="110" fill="#f2f2ec" font-family="'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">LET'S BUILD SOMETHING <tspan fill="#ff1f1f">BOLD.</tspan></text>
+
+    <!-- Tagline + URL -->
+    <text x="76" y="144" fill="#9a9a92" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="2.2">DESIGN WITH INTENT  /  BUILD WITH PURPOSE</text>
+    <text x="76" y="168" fill="#60605a" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="10.5" letter-spacing="2">JEIZI PRODUCTIONS  ©  2026  —  JEIZIPRODUCTIONS.COM</text>
+
+    <!-- Right-side Official Brand Mark Badge (aligned flush at x=1232) -->
+    <rect x="1088" y="36" width="144" height="128" rx="3" fill="#0b0b0b" stroke="#f2f2ec" stroke-opacity="0.16" stroke-width="1.2"/>
+    <rect x="1088" y="36" width="48" height="2" fill="#ff1f1f"/>
+    <!-- Authentic Official Jeizi Productions Logo (74x74 centered at 1160, 91) -->
+    <g transform="translate(1123, 54) scale(0.061667)">
+      <path fill="#ffffff" fill-rule="evenodd" d="M569.5 34.5V543H975L741.5 309.5V485H626.5V34L1193.5 599.5L1137 656H741.5V890L835 796.5L916 877.5L626.5 1165.5V656H569.5V1165.5L4 600L60.5 543H455V310L402 363L321 282L569.5 34.5ZM222.5 656H455V888.5L222.5 656Z"/>
+      <polygon fill="#d30000" points="856,725 1183,725 1019.5,888.5"/>
+    </g>
+    <text x="1152" y="150" text-anchor="middle" fill="#9a9a92" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="9.5" letter-spacing="2">EST. 2018</text>
+    <!-- Crisp vector arrow icon -->
+    <path d="M1193 149L1200 142M1194.5 142H1200V147.5" stroke="#ff1f1f" stroke-width="1.4" stroke-linecap="square"/>
+  </g>
+</svg>
