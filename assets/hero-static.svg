@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+<defs><pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#1b222b" stroke-width="1"/></pattern><linearGradient id="r" x1="0" x2="1"><stop stop-color="#ef3340"/><stop offset="1" stop-color="#ff5964"/></linearGradient></defs>
+<rect width="1280" height="420" fill="#0b0d10"/><rect width="1280" height="420" fill="url(#g)"/>
+<path d="M54 20H1220M54 398H1220" stroke="#343b45"/><path d="M54 20H270" stroke="url(#r)" stroke-width="3"/><rect x="54" y="46" width="8" height="328" fill="#ef3340"/>
+<text x="88" y="68" fill="#9ba3ad" font-family="monospace" font-size="14" letter-spacing="2">JEIZI PRODUCTIONS / INDEPENDENT CREATIVE DEVELOPER</text>
+<text x="80" y="226" fill="#f4f5f7" font-family="Arial,sans-serif" font-size="112" font-weight="900">JEIZI.</text><path d="M88 258H492" stroke="#ef3340" stroke-width="6"/>
+<text x="88" y="316" fill="#f4f5f7" font-family="Arial,sans-serif" font-size="25" font-weight="700">BOLD IDEAS. SHARP DESIGN.</text><text x="88" y="350" fill="#9ba3ad" font-family="monospace" font-size="14">FULL-STACK DEVELOPER / GRAPHIC DESIGNER</text>
+<rect x="835" y="54" width="383" height="312" rx="8" fill="#0e1116" stroke="#303842" stroke-width="2"/><path d="M835 104H1218" stroke="#303842"/>
+<text x="862" y="87" fill="#9ba3ad" font-family="monospace" font-size="15">JP / DIGITAL STUDIO</text><text x="862" y="153" fill="#f4f5f7" font-family="Arial,sans-serif" font-size="24" font-weight="700">DESIGN</text><text x="862" y="191" fill="#f4f5f7" font-family="Arial,sans-serif" font-size="24" font-weight="700">ENGINEERING</text><text x="862" y="229" fill="#f4f5f7" font-family="Arial,sans-serif" font-size="24" font-weight="700">SYSTEMS</text><path d="M862 246H1188" stroke="#303842"/><text x="862" y="289" fill="#9ba3ad" font-family="monospace" font-size="13">PH / REMOTE WORLDWIDE</text><text x="862" y="321" fill="#ff5964" font-family="monospace" font-size="13">EST. 2018 / 2026</text>
+<path d="M1165 282 1173 290V303H1187L1195 311H1173V332L1165 324V311H1143L1135 303H1157V290Z" fill="#f4f5f7"/><path d="M1175 317H1195L1185 327Z" fill="#ef3340"/>
+<text x="54" y="414" fill="#77818d" font-family="monospace" font-size="11">DESIGN WITH INTENT / BUILD WITH PURPOSE</text><circle cx="1198" cy="392" r="7" fill="#ef3340"/><circle cx="1198" cy="392" r="12" fill="none" stroke="#ef3340"/>
+</svg>
